@@ -2,3 +2,43 @@
   Переменные для вашего проекта
   и их переопределение под различные устройства
 */
+
+:root {
+  --background-color: #000128;
+  --background-image: url('../images/cover-image-dark.png');
+  --text-color: #f5b4d0;
+  --heading-color: #ff0070;
+  --heading-color-translucent: rgb(255 0 112 / 50%);
+  --accent-color: #ff0070;
+  --decor-text-color: #000128;
+  --title-color: #dd00ff;
+  --record-display: flex;
+
+  --font-family: 'IBM Plex mono', 'Courier New', monospace;
+  --title-font-size: clamp(7.25rem, 7.0115rem + 1.0178vw, 7.5rem);
+
+  --page-padding: 10px;
+  --content-padding: 40px;
+  --section-gap: 50px;
+  --gallery-gap: 10px;
+  --cards-gap: 20px;
+  --text-gap: 10px;
+  --screen-min-height: 668px;
+}
+
+@media (width >= 768px) {
+  :root {
+    --title-font-size: clamp(7.5rem, 0.5625rem + 14.4531vw, 9.8125rem);
+    --page-padding: 20px;
+    --content-padding: 60px;
+    --section-gap: 80px;
+    --gallery-gap: 20px;
+    --screen-min-height: 1024px;
+  }
+}
+
+@media (width >= 1024px) {
+  :root {
+    --screen-min-height: 768px;
+  }
+}
